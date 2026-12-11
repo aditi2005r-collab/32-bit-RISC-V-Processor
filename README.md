@@ -91,12 +91,18 @@ This academic implementation was developed with
 reference to the above learning resources.
 ## Processor Datapath
 
-![Processor Datapath](processor-datapath.png)
+![Processor Datapath](PROCESSOR-DATAPATH.png)
 
 ## Simulation Results
 
-![ANDI Test Result](andi-test-result.png)
+![ANDI Test Result](ANDI-TEST-RESULT.png)
 
 ## Project Documentation
 
-[View Project Report](project-report.pdf)
+[View Project Report](32_BIT_RISCV_REPORT.docx)
+
+[View Presentation](RISC_V_32bit_PPT.pptx)
+
+## Source File Availability
+
+The original Logisim circuit file is currently unavailable. Documentation and recorded simulation results are provided for reference.

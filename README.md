@@ -89,3 +89,14 @@ Future improvements include:
 
 This academic implementation was developed with
 reference to the above learning resources.
+## Processor Datapath
+
+![Processor Datapath](processor-datapath.png)
+
+## Simulation Results
+
+![ANDI Test Result](andi-test-result.png)
+
+## Project Documentation
+
+[View Project Report](project-report.pdf)
